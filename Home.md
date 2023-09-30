@@ -1,13 +1,13 @@
 Auswertung KandidatInnen Liste Südtiroler Landtagswahlen 2023
 
 ## Gesamt:
-### Alter:
+### Alter
 - Jüngste KandidatIn: 18 - **Fratelli D'Italia**
 - Älteste KandidatIn: 80 - **Fratelli D'Italia**
 - Jüngste Liste: **JWA - WIRTH ANDERLAN**
 - Älteste Liste: **VITA**
 
-### Geschlechter Verhältnis: 
+### Geschlechter Verhältnis
 - kleinster Anteil an Frauen: **Die Freiheitlichen** (8 von 28)
 - größter Anteil an Frauen: **PD** (21 von 35)
 
