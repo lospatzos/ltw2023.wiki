@@ -1,4 +1,3 @@
-Auswertung KandidatInnen Liste Südtiroler Landtagswahlen 2023
 
 ## Gesamt:
 ### Alter
